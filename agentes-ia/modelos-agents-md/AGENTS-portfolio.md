@@ -1,0 +1,2 @@
+## Evolução profissional do produto
+Em revisões amplas, use $evoluir-portfolio. Primeiro faça diagnóstico somente leitura e apresente plano em três fases (arquitetura e dados, interface, funcionalidades). Aguarde aprovação explícita antes de editar qualquer arquivo. Depois preserve contratos e regras, implemente incrementalmente e registre evidências. O fluxo de Git só começa após uma alteração aprovada e validada.
