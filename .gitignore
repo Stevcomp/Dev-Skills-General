@@ -1,11 +1,3 @@
-.env
-.env.*
-!.env.example
-*.log
-.DS_Store
-Thumbs.db
-desktop.ini
-node_modules/
-__pycache__/
-.venv/
-*.zip
+```gitignore
+# Um arquivo na raiz
+/AGENTS.md
